@@ -1,77 +1,201 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="杨小波的技术作品集：聚焦数据产品、AI Native 研发与市场营销应用，展示智能体、数据查询、GIS 可视化及全栈交付经验。"><meta name="theme-color" content="#142b2a"><title>杨小波｜数据产品与 AI 应用作品集</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=c8bf19b770"><script src="app.js?v=22bd9bde88" defer></script></head>
-<body><a class="skip" href="#projects">跳到项目</a><header class="site-header"><a class="brand" href="#top"><span class="monogram">Y.</span><span>杨小波<small>技术作品集</small></span></a><nav aria-label="项目导航"><a href="#ai"><span>01</span>AI Agent 工作站</a><a href="#data"><span>02</span>潜研数据终端</a><a href="#car"><span>03</span>车友平台</a><a href="#soil"><span>04</span>土壤信用系统</a><a href="#crp"><span>05</span>中粮 CRP</a></nav><a class="top-link" href="#about">关于我 ↓</a></header>
-<main id="top"><section class="hero" aria-labelledby="hero-title"><div class="hero-main"><p class="eyebrow">ENGINEERING PORTFOLIO / 2026</p><h1 id="hero-title">杨小波<span>数据产品与<br>AI 应用</span></h1><p class="hero-intro">将 AI 融入需求、开发、测试与部署，<br class="desktop-break">打造面向数据查询分析、营销策划和内容创作的应用。</p><div class="hero-actions"><a class="primary" href="#projects">查看项目 <span>↓</span></a><span>10 年软件研发经验</span></div></div><aside class="hero-aside"><span class="folio-label">专业能力 / FOCUS</span><div class="focus"><span>01</span><div><h2>数据产品开发</h2><p>数据查询 · GIS 与图表 · 分析报告</p></div></div><div class="focus"><span>02</span><div><h2>AI Native 研发</h2><p>需求与方案 · AI 协作开发 · 评审与验收</p></div></div><div class="focus"><span>03</span><div><h2>市场营销应用</h2><p>营销策划 · 内容创作 · 营销图片生成</p></div></div><div class="aside-foot">精选项目 05 <span>个人职责与交付成果</span></div></aside></section>
-<section class="project-index" id="projects" aria-label="项目目录"><div class="index-title"><p class="eyebrow">SELECTED WORK</p><h2>代表项目</h2><p>从营销智能体到数据查询分析，展示 AI Native 研发、数据产品开发与全栈交付经验。</p></div><div class="index-grid"><a class="index-card" href="#ai"><span class="index-number">01</span><span><strong>AI Agent 工作站</strong><small>独立设计与全栈开发</small></span><span aria-hidden="true">↗</span></a><a class="index-card" href="#data"><span class="index-number">02</span><span><strong>潜研数据终端</strong><small>前端主要负责人 / 参与部分后端开发</small></span><span aria-hidden="true">↗</span></a><a class="index-card" href="#car"><span class="index-number">03</span><span><strong>车友汽车服务平台</strong><small>独立全栈开发</small></span><span aria-hidden="true">↗</span></a><a class="index-card" href="#soil"><span class="index-number">04</span><span><strong>全国土壤信用记录系统</strong><small>项目负责人之一 / 核心前端及部分接口开发</small></span><span aria-hidden="true">↗</span></a><a class="index-card" href="#crp"><span class="index-number">05</span><span><strong>中粮集团 CRP 风险管理系统</strong><small>核心前端开发</small></span><span aria-hidden="true">↗</span></a></div></section>
-<section class="project" id="ai" aria-labelledby="title-ai">
-<div class="project-heading"><span class="section-number">01</span><div><p class="eyebrow">AI NATIVE / MARKETING</p><h2 id="title-ai">AI Agent 工作站</h2><p class="subtitle">无界智体 · 营销策划、内容创作与图片生成</p></div></div>
-<div class="project-meta"><span>2026.03—至今</span><span class="status">已上线 · 持续迭代</span></div>
-<div class="source-links project-entry-links"></div>
-<p class="project-lead">面向市场营销场景，支持营销策划、内容创作和营销图片生成，同时覆盖方案审核、隐患识别等垂直领域应用。</p>
-<div class="ownership"><span>项目职责</span><h3>独立设计与全栈开发</h3><p>独立完成用户工作台、企业管理后台、平台管理后台及服务端的设计、开发和部署；采用 AI Native 研发方式，持续迭代已上线平台。</p></div>
-<div class="tags" aria-label="项目技术栈"><span>Python / FastAPI</span><span>React / TypeScript</span><span>LangGraph</span><span>LiteLLM</span><span>PostgreSQL / pgvector</span><span>Celery / Redis</span><span>SSE</span><span>Kubernetes</span><span>GitHub Actions</span></div>
-<div class="technical-grid"><div class="technical-point"><h3>Agent 工作流</h3><p>基于 LangGraph 编排材料分类、任务规划、工具调用与结果检查，支持失败重试和已完成步骤结果复用，生成业务文档与图片。</p></div><div class="technical-point"><h3>权限与用量管理</h3><p>实现企业间数据隔离、成员权限和使用额度管理；通过 LiteLLM 统一接入模型，按任务预留额度并在结束后结算，支持企业管理使用权限与成本。</p></div><div class="technical-point"><h3>RAG 与异步任务</h3><p>使用 pgvector 检索文档并标注资料来源；通过 Celery / Redis 执行长任务、SSE 推送进度，方便用户查看回答依据和任务状态。</p></div><div class="technical-point"><h3>版本管理</h3><p>实现发布前检查与发布记录，让运行中的任务继续使用启动时的配置，避免后续修改影响执行；结合任务监控、异常告警及 CI/CD 支持系统运维。</p></div><div class="technical-point"><h3>AI Native</h3><p>将 AI 贯穿需求分析、方案设计、代码实现、测试、问题排查和部署，完成平台全流程研发；通过自定义 Skill 复用开发流程、Git Worktree 隔离功能开发，由本人把控技术方案、代码评审、功能验收及集成回归，支持平台持续迭代。</p></div></div>
-<div class="outcome"><span>交付成果</span><p>独立开发并上线企业级智能体平台，包含用户工作台、企业管理后台、平台管理后台及服务端；截至目前已上架 9 个智能体，重点支持营销策划、内容创作和营销图片生成，同时覆盖方案审核、隐患识别等垂直领域应用。</p></div>
-<h3 class="gallery-heading">代表页面<span>已脱敏 · 点击查看大图</span></h3>
-<div class="gallery gallery-count-5"><figure><a class="image-link" href="assets/ai-marketing.png" data-title="营销应用" aria-label="放大查看：营销应用"><img src="assets/ai-marketing.png" alt="营销应用，公开脱敏截图" width="1800" height="989" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>营销应用</strong><span>支持生成商品图、营销海报等图片内容。</span></figcaption></figure><figure><a class="image-link" href="assets/ai-agents.png" data-title="智能体应用" aria-label="放大查看：智能体应用"><img src="assets/ai-agents.png" alt="智能体应用，公开脱敏截图" width="1800" height="989" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>智能体应用</strong><span>提供报价、隐患识别和方案智能审核等业务功能。</span></figcaption></figure><figure><a class="image-link" href="assets/ai-release.png" data-title="版本管理" aria-label="放大查看：版本管理"><img src="assets/ai-release.png" alt="版本管理，公开脱敏截图" width="1800" height="933" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>版本管理</strong><span>分别管理待发布版本与已发布版本，运行中的任务继续使用启动时的配置。</span></figcaption></figure><figure><a class="image-link" href="assets/ai-health.png" data-title="运行监控" aria-label="放大查看：运行监控"><img src="assets/ai-health.png" alt="运行监控，公开脱敏截图" width="1800" height="877" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>运行监控</strong><span>集中查看数据库、后台任务、定时任务和异常告警。</span></figcaption></figure><figure><a class="image-link" href="assets/ai-deployment.png" data-title="部署前检查" aria-label="放大查看：部署前检查"><img src="assets/ai-deployment.png" alt="部署前检查，公开脱敏截图" width="1800" height="885" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>部署前检查</strong><span>检查正在执行的任务及系统状态，判断是否可以进行维护。</span></figcaption></figure></div></section><section class="project" id="data" aria-labelledby="title-data">
-<div class="project-heading"><span class="section-number">02</span><div><p class="eyebrow">DATA PRODUCT / GIS</p><h2 id="title-data">潜研数据终端</h2><p class="subtitle">数据查询与可视化分析</p></div></div>
-<div class="project-meta"><span>2021.09—2026.04</span><span class="status">客户私有化部署</span></div>
-<div class="source-links project-entry-links"></div>
-<p class="project-lead">将数据与分析结果转化为易用的产品功能，支持研究人员检索数据、分析企业分布并导出报告。</p>
-<div class="ownership"><span>项目职责</span><h3>前端主要负责人 / 参与部分后端开发</h3><p>主要负责数据查询与分析页面、管理后台，参与部分后端开发；数据采集、治理及算法由其他成员负责。</p></div>
-<div class="tags" aria-label="项目技术栈"><span>Vue 3 / TypeScript</span><span>GraphQL</span><span>ECharts</span><span>Leaflet / Turf.js</span><span>pnpm workspace</span><span>后端 Python / Django</span><span>PostgreSQL</span><span>Elasticsearch</span></div>
-<div class="technical-grid"><div class="technical-point"><h3>配置驱动查询</h3><p>根据字段配置生成筛选表单、结果表格及查询参数，使同类数据表共用查询页面；采用 Monorepo 管理多个前端应用，共享接口、组件和工具代码，减少重复开发。</p></div><div class="technical-point"><h3>GIS 与数据可视化</h3><p>基于 Leaflet / Turf.js 支持用户在地图上划定查询范围，联动展示区域内的企业分布、ECharts 图表和明细列表，支持产业分布分析。</p></div><div class="technical-point"><h3>报表导出</h3><p>支持字段选择、拖拽排序、Excel 导出与下载记录，并生成 PDF 分析报告，方便研究人员整理数据和汇报成果。</p></div></div>
-<div class="outcome"><span>交付成果</span><p>主要负责数据查询与分析页面、管理后台，支持研究人员检索数据、分析企业分布并导出报告。参与部分后端开发，数据采集、治理及算法由其他成员负责。</p></div>
-<h3 class="gallery-heading">代表页面<span>已脱敏 · 点击查看大图</span></h3>
-<div class="gallery gallery-count-4"><figure><a class="image-link" href="assets/data-query.png" data-title="数据查询" aria-label="放大查看：数据查询"><img src="assets/data-query.png" alt="数据查询，公开脱敏截图" width="1920" height="953" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>数据查询</strong><span>支持组合多个筛选条件，通过表格查看查询结果。</span></figcaption></figure><figure><a class="image-link" href="assets/data-config.png" data-title="字段配置" aria-label="放大查看：字段配置"><img src="assets/data-config.png" alt="字段配置，公开脱敏截图" width="1920" height="953" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>字段配置</strong><span>设置字段是否显示、筛选方式和排列顺序，让同类数据表共用查询页面。</span></figcaption></figure><figure><a class="image-link" href="assets/data-gis.png" data-title="地图查询与分析" aria-label="放大查看：地图查询与分析"><img src="assets/data-gis.png" alt="地图查询与分析，公开脱敏截图" width="1920" height="953" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>地图查询与分析</strong><span>在地图上划定查询范围，查看区域内的企业分布、统计图表和明细列表。</span></figcaption></figure><figure><a class="image-link" href="assets/data-vc.png" data-title="数据可视化" aria-label="放大查看：数据可视化"><img src="assets/data-vc.png" alt="数据可视化，公开脱敏截图" width="1920" height="1079" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>数据可视化</strong><span>结合地图、区域排名、行业分布和明细列表展示分析结果。</span></figcaption></figure></div><p class="evidence-note">项目界面展示（历史版本）。</p></section><section class="project" id="car" aria-labelledby="title-car">
-<div class="project-heading"><span class="section-number">03</span><div><p class="eyebrow">FULL-STACK DELIVERY</p><h2 id="title-car">车友汽车服务平台</h2><p class="subtitle">大成汽车服务 · 门店业务系统</p></div></div>
-<div class="project-meta"><span>2021.01—2023.01</span><span class="status">已上线运营</span></div>
-<div class="source-links project-entry-links"></div>
-<p class="project-lead">统一管理团购券核销、会员服务与财务核算，支持汽车服务门店日常运营。</p>
-<div class="ownership"><span>项目职责</span><h3>独立全栈开发</h3><p>独立完成需求分析、技术选型、数据库设计、服务端、管理后台和微信端开发及部署。</p></div>
-<div class="tags" aria-label="项目技术栈"><span>Java / Spring Boot</span><span>微信生态</span></div>
-<div class="technical-grid"><div class="technical-point"><h3>团购券核销</h3><p>通过策略模式统一对接抖音、快手、美团，封装鉴权与核销差异，处理状态同步和异常恢复，减少门店跨平台操作。</p></div><div class="technical-point"><h3>财务核算</h3><p>将原有 Excel 核算流程纳入系统，支持阶梯提成、绩效及薪资规则配置，并提供按门店、日期和渠道筛选的收支统计。</p></div></div>
-<div class="outcome"><span>交付成果</span><p>独立完成需求分析、数据库设计、前后端开发及部署，以“大成汽车服务”运营，支持预约、订单、会员和结算管理。</p></div>
-<h3 class="gallery-heading">代表页面<span>演示数据 · 点击查看大图</span></h3>
-<div class="gallery gallery-count-2"><figure><a class="image-link" href="assets/car-overview.png" data-title="门店工作台" aria-label="放大查看：门店工作台"><img src="assets/car-overview.png" alt="门店工作台，公开脱敏截图" width="1800" height="830" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>门店工作台</strong><span>集中展示门店服务、会员管理和收支情况。</span></figcaption></figure><figure><a class="image-link" href="assets/car-finance.png" data-title="收支统计" aria-label="放大查看：收支统计"><img src="assets/car-finance.png" alt="收支统计，公开脱敏截图" width="1800" height="698" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>收支统计</strong><span>按门店、日期和团购渠道筛选，对比月度收入与支出。</span></figcaption></figure></div><p class="evidence-note">账号与门店信息已脱敏；经营金额、会员数量及图表均为演示数据。</p></section><section class="project" id="soil" aria-labelledby="title-soil">
-<div class="project-heading"><span class="section-number">04</span><div><p class="eyebrow">PUBLIC SERVICE</p><h2 id="title-soil">全国土壤信用记录系统</h2><p class="subtitle">信用信息管理与公众查询</p></div></div>
-<div class="project-meta"><span>2020.01—2020.06</span><span class="status">公众信用查询</span></div>
-<div class="source-links project-entry-links"><a href="http://soilcredit.mee.gov.cn/#/XYJL" target="_blank" rel="noopener noreferrer">访问土壤信用系统 ↗</a><a href="http://shuzitiandi.com/" target="_blank" rel="noopener noreferrer">数字天地 · 企业官网 ↗</a></div>
-<p class="project-lead">面向土壤修复从业单位与个人，提供信息填报、审核及信用查询服务。</p>
-<div class="ownership"><span>项目职责</span><h3>项目负责人之一 / 核心前端及部分接口开发</h3><p>作为项目负责人之一全程参与，负责核心前端、查询页面、地图展示及部分接口开发，参与接口联调、测试问题修复和版本发布。</p></div>
-<div class="tags" aria-label="项目技术栈"><span>Vue / JavaScript</span><span>ECharts</span><span>Leaflet / Cesium</span><span>Node.js</span><span>PostgreSQL</span></div>
-<div class="technical-grid"><div class="technical-point"><h3>查询、可视化与项目交付</h3><p>开发多条件查询、级联筛选、GIS 地图及统计图表，封装公共组件；完成部分接口的查询参数处理、格式转换及数据库操作，协调联调、测试问题修复与发布。</p></div></div>
-<div class="outcome"><span>交付成果</span><p>全程参与建设，实现从业单位与个人信用信息的在线填报、审核和公众查询。</p></div>
-<h3 class="gallery-heading">代表页面<span>已脱敏 · 点击查看大图</span></h3>
-<div class="gallery gallery-count-2"><figure><a class="image-link" href="assets/soil-home.png" data-title="公众查询首页" aria-label="放大查看：公众查询首页"><img src="assets/soil-home.png" alt="公众查询首页，公开脱敏截图" width="1788" height="927" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>公众查询首页</strong><span>支持按从业单位、从业个人和项目名称查询信用信息。</span></figcaption></figure><figure><a class="image-link" href="assets/soil-query.png" data-title="高级查询" aria-label="放大查看：高级查询"><img src="assets/soil-query.png" alt="高级查询，公开脱敏截图" width="1788" height="800" loading="lazy" decoding="async"><span class="zoom-label" aria-hidden="true">查看大图 ↗</span></a><figcaption><strong>高级查询</strong><span>支持组合单位属性、项目类型等条件查询。</span></figcaption></figure></div><p class="evidence-note">系统全称：建设用地土壤污染风险管控和修复从业单位和个人执业情况信用记录系统。</p></section><section class="project" id="crp" aria-labelledby="title-crp">
-<div class="project-heading"><span class="section-number">05</span><div><p class="eyebrow">ENTERPRISE RISK</p><h2 id="title-crp">中粮集团 CRP 风险管理系统</h2><p class="subtitle">集团风险管理与行情分析</p></div></div>
-<div class="project-meta"><span>2017.04—2019.03</span><span class="status">验收时间：2018.04</span></div>
-<div class="source-links project-entry-links"><a href="http://www.dossp.cn/" target="_blank" rel="noopener noreferrer">东方宇阳 · 企业官网 ↗</a><a href="http://www.dossp.cn/home/course.html" target="_blank" rel="noopener noreferrer">公司项目大事记 ↗</a><a href="https://tech.huanqiu.com/article/9CaKrnKh5js" target="_blank" rel="noopener noreferrer">公开专访 ↗</a></div>
-<p class="project-lead">面向集团大宗商品风险管理，提供行情分析、风险展示和审批功能。</p>
-<div class="ownership"><span>项目职责</span><h3>核心前端开发</h3><p>负责核心业务页面、行情与风险图表和公共组件开发，配合后端完成接口联调、测试问题修复及上线。</p></div>
-<div class="tags" aria-label="项目技术栈"><span>Vue / JavaScript</span><span>ECharts</span></div>
-<div class="technical-grid"><div class="technical-point"><h3>行情分析与风险管理</h3><p>开发国际大豆期货等价格走势、风险录入、规则配置和多级审批页面；封装通用查询与图表组件，实现图表联动和权限相关交互，配合联调与上线。</p></div></div>
-<div class="outcome"><span>交付成果</span><p>交付集团大宗商品行情分析、风险展示和审批页面，支持内部风险分析与处理进度查询。</p></div>
-<h3 class="gallery-heading">项目交付记录<span></span></h3>
-<div class="text-case"><p>应用场景：集团内部风险管理。</p><div class="milestones"><div><span>2017.04</span><strong>开始参与</strong></div><div><span>2018.04</span><strong>项目通过验收</strong></div><div><span>2019.03</span><strong>参与结束</strong></div></div></div></section>
-<section class="about" id="about" aria-labelledby="about-title">
-<div class="about-heading"><div><p class="eyebrow">ABOUT THE ENGINEER</p><h2 id="about-title">关于我</h2></div><p class="about-position">AI 应用全栈工程师<span>10 年软件研发经验</span></p></div>
-<p class="about-intro">围绕数据查询分析与市场营销场景开发产品。具备数据产品前端及部分后端开发经验，并以 AI Native 方式独立完成智能体平台研发。</p>
-<div class="tags" aria-label="AI Native 研发工具与实践"><span>Codex</span><span>Claude Code</span><span>DeepSeek</span><span>自定义 Skill</span><span>Git Worktree</span><span>代码评审与测试验收</span></div>
-<div class="about-grid">
-<div class="about-strengths"><h3>个人优势</h3>
-<article><h4><span>01</span>AI 应用开发</h4><p>10 年软件研发经验，具备 Agent、RAG 与多模态应用经验，采用 AI Native 研发方式，能独立完成需求分析、方案设计、前后端开发、测试与部署。</p></article>
-<article><h4><span>02</span>数据产品开发</h4><p>具备数据查询、可视化分析和报表等功能开发经验，主要负责前端及管理后台，参与部分后端开发，能够将数据与分析结果转化为易用的产品功能。</p></article>
-<article><h4><span>03</span>前端与可视化</h4><p>擅长组件化开发、配置驱动页面和 Monorepo 代码复用，具备 ECharts、GIS 地图应用及政企项目经验，能承担核心研发、需求沟通和团队协作。</p></article>
-</div>
-<div class="about-career"><h3>工作背景</h3>
-<article><div class="career-meta"><span>2021.09—至今</span><span>全栈工程师 / 项目负责人</span></div><h4>深圳市世纪创元科技有限公司</h4><p>独立开发并上线 AI Agent 工作站；主要负责潜研数据终端前端，并参与其部分后端开发；参与科研 AI 助手研发。</p><p>参与需求澄清与技术方案讨论，安排开发任务、推进版本发布，建立自动化测试与构建流程；负责公司高新技术企业认定期间的专利申请工作。</p></article>
-<article><div class="career-meta"><span>2019.04—2021.08</span><span>高级前端工程师</span></div><h4><a href="http://shuzitiandi.com/" target="_blank" rel="noopener noreferrer">数字天地（北京）信息科技有限公司 ↗</a></h4><p>全程参与土壤信用记录系统建设，负责核心前端及部分接口；担任生物多样性保护监管平台前端组长，负责核心页面、GIS 地图展示、任务协调与新人指导。</p></article>
-<article><div class="career-meta"><span>2016.07—2019.03</span><span>前端开发工程师</span></div><h4><a href="http://www.dossp.cn/" target="_blank" rel="noopener noreferrer">东方宇阳信息科技（北京）有限公司 ↗</a></h4><p>负责中粮 CRP 核心前端、行情与风险可视化开发，封装公共组件，参与接口联调、测试问题修复及上线。</p></article>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="杨小波，AI 应用全栈工程师。企业 Agent 平台无界智体、潜研数据终端、全国土壤信用记录系统、中粮 CRP 风险管理系统。">
+<meta name="theme-color" content="#0f172a">
+<title>杨小波｜AI 应用全栈工程师</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=5">
+<script src="app.js?v=4" defer></script>
+</head>
+<body>
+<div class="spotlight" aria-hidden="true"></div>
+<a class="skip" href="#content">跳到正文</a>
 
-</div></div>
-<div class="about-education"><h3>教育背景</h3><p><strong>北华大学</strong><span>计算机科学与技术 · 全日制本科 · 学士</span><span>2012.09—2016.07</span></p></div>
+<div class="wrap">
+
+<header class="side">
+  <div>
+    <h1><a href="#top">杨小波</a></h1>
+    <h2>AI 应用全栈工程师</h2>
+    <p class="tagline">Agent 生产落地</p>
+    <ul class="contact" aria-label="联系方式">
+      <li><a href="https://github.com/yxb94616" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>github.com/yxb94616</span></a></li>
+    </ul>
+    <nav class="toc" aria-label="页面导航">
+      <ul>
+        <li><a href="#about"><span class="ln"></span><span class="tx">个人优势</span></a></li>
+        <li><a href="#experience"><span class="ln"></span><span class="tx">主要经历</span></a></li>
+        <li class="sub"><a href="#p-ai"><span class="tx">无界智体</span></a></li>
+        <li class="sub"><a href="#p-data"><span class="tx">潜研数据终端</span></a></li>
+        <li class="sub"><a href="#p-soil"><span class="tx">土壤信用记录系统</span></a></li>
+        <li class="sub"><a href="#p-crp"><span class="tx">中粮 CRP</span></a></li>
+        <li><a href="#skills"><span class="ln"></span><span class="tx">专业技能</span></a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="side-foot">北华大学 · 计算机科学与技术 · 全日制本科 · 学士<br>2012.09 — 2016.07</p>
+</header>
+
+<main id="content">
+
+<!-- ================= 个人优势 ================= -->
+<section id="about" aria-labelledby="h-about">
+  <h2 class="sec-h" id="h-about">个人优势</h2>
+  <p>近 2 年专注 AI 应用开发。从零独立开发企业 Agent 平台<a class="hl" href="#p-ai">「无界智体」</a>，需求、架构、前后端到 K8s 部署由本人完成，目前上线 <strong>11 个智能体</strong>，已在实际业务中使用。</p>
+  <p>做 Agent 时处理过的实际问题：<strong>长任务中断恢复</strong>、<strong>模型结构化输出校验</strong>、<strong>多租户计费防重复扣费</strong>、<strong>配置变更不影响运行中的任务</strong>。上线前会用真实样本和人工评审结果对比效果。</p>
+  <p>10 年软件开发经验，此前主要做前端和数据可视化（政务系统、GIS、企业数据产品），担任过前端组长，负责任务分配和新人指导。</p>
 </section>
-</main><footer><span>© 2026 杨小波 · 技术作品集</span><p>更新于 2026-10-21 · 项目截图已脱敏；演示数据已标注。</p><a href="#top">回到顶部 ↑</a></footer>
-<dialog id="image-viewer" aria-label="截图大图预览"><div class="viewer-toolbar"><p id="viewer-title"></p><div class="viewer-controls"><button type="button" id="viewer-zoom" aria-pressed="false">查看细节</button><button type="button" id="viewer-close" aria-label="关闭大图">关闭 <span aria-hidden="true">×</span></button></div></div><div class="viewer-image"><img id="viewer-img" alt=""></div><p class="viewer-tip">点击“查看细节”放大，可滑动查看；点击“关闭”返回。</p></dialog>
-</body></html>
+
+<!-- ================= 主要经历 ================= -->
+<section id="experience" aria-labelledby="h-exp">
+  <h2 class="sec-h" id="h-exp">主要经历</h2>
+
+  <!-- 世纪创元 -->
+  <article class="job">
+    <header class="job-h">
+      <p class="job-time">2021.09 — 至今</p>
+      <h3>深圳市世纪创元科技有限公司<span class="attr">高新技术企业</span></h3>
+      <p class="job-role">AI 应用全栈工程师 / 项目负责人 · 数据产品与 AI 应用</p>
+      <p>负责公司 AI 平台「无界智体」的独立开发，以及潜研数据终端的项目管理、产品设计和前后端开发。负责版本计划与发布，搭建自动化测试和构建流程；公司申报高新技术企业期间负责专利申请。</p>
+    </header>
+
+    <div class="project" id="p-ai">
+      <h4>无界智体 · 企业 Agent 平台</h4>
+      <p class="meta">独立开发 · 架构设计、前后端开发与上线部署（AI 辅助开发）</p>
+      <div class="gallery">
+        <button type="button" class="g-main" aria-label="放大查看截图"><img src="assets/ai-agents.png" alt="智能体应用" width="1800" height="989"><span class="g-zoom">点击放大 ⤢</span></button>
+        <p class="g-cap"><b>智能体应用</b><span>报价、隐患识别和方案智能审核等业务功能</span></p>
+        <div class="g-thumbs">
+          <button type="button" class="on" data-src="assets/ai-agents.png" data-title="智能体应用" data-cap="报价、隐患识别和方案智能审核等业务功能"><img src="assets/ai-agents.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/ai-marketing.png" data-title="营销应用" data-cap="生成商品图、营销海报等图片内容"><img src="assets/ai-marketing.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/ai-release.png" data-title="版本管理" data-cap="分别管理待发布与已发布版本，运行中的任务继续使用启动时的配置"><img src="assets/ai-release.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/ai-health.png" data-title="运行监控" data-cap="集中查看数据库、后台任务、定时任务和异常告警"><img src="assets/ai-health.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/ai-deployment.png" data-title="部署前检查" data-cap="检查正在执行的任务及系统状态，判断是否可以进行维护"><img src="assets/ai-deployment.png" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <p>多租户的企业智能体平台，包含用户工作台、企业管理后台、平台管理后台和服务端。目前上线 11 个智能体，常用的有报价方案生成、施工方案智审和电商内容制作。</p>
+      <div class="stats">
+        <div><b>90%+</b><span>报价初稿采纳率</span></div>
+        <div><b>2–3 h → 3–5 min</b><span>单份报价耗时</span></div>
+        <div><b>70–80%</b><span>智审与专家意见一致率</span></div>
+      </div>
+      <ul class="points">
+        <li><b>平台化设计</b>模型调用、知识库、积分计费、任务执行和进度推送封装为平台公共模块，新智能体基于这些模块组合开发，复杂流程用 LangGraph 编排。管理员可配置已有智能体的模型、知识库和开放范围并发布新版本，任务启动时锁定当时的配置版本，发布新版本不影响运行中的任务。</li>
+        <li><b>业务数据接入（MCP）</b>智能体通过 MCP 获取业务系统数据，如电商主图与详情图生成按 SKU 获取商品信息，应急隐患识别调取台账、历史巡检和工单记录。</li>
+        <li><b>报价方案生成</b>初稿采纳率 90% 以上，单份方案从人工 2–3 小时缩短到 3–5 分钟。用 LangGraph 拆成材料理解、范围确认、费用测算、文档生成四个阶段，信息缺失时中断请用户补充，改需求后从 Checkpoint 断点继续；金额计算和必填校验由代码完成，模型输出经 Pydantic 校验。</li>
+        <li><b>施工方案智审</b>用 36 份真实方案与专家评审意见逐条对照，一致率约 70%–80%；专家评审从原来的小半天，变为先看 3–5 分钟生成的初稿再复核。多模态模型读取方案原文和现场照片，pgvector 检索规范条文，每条意见标注原文、照片和规范出处。测试过混合检索与 Rerank，结合文档量和延迟要求，暂用纯向量检索。</li>
+        <li><b>长任务执行</b>文档解析、生图、多轮报价等长任务用 Celery 异步执行，状态存 PostgreSQL，中断后从最近状态继续，已完成节点不重跑，失败节点单独重试；前端通过 SSE 显示进度，断线重连后补齐进度消息。接入 Langfuse 追踪模型调用链路，配合任务监控与告警，排查节点耗时和模型调用失败。</li>
+        <li><b>多租户与成本</b>按企业租户隔离智能体权限和积分账户，通过 LiteLLM 统一接入多家模型厂商并配置主备降级。调用前预扣积分、按实际用量结算，用幂等记录防止重试或恢复时重复扣费；Token 成本可按企业、成员追溯。</li>
+        <li><b>AI 辅助开发</b>主要使用 Claude Code / Codex 开发，常用开发流程写成自定义 Skill，用 Git Worktree 并行推进多个功能；本人负责架构设计、代码审查和功能验收，GitHub Actions 自动构建部署。</li>
+      </ul>
+      <ul class="pills"><li>Python / FastAPI</li><li>LangGraph</li><li>LiteLLM</li><li>MCP</li><li>Langfuse</li><li>React / TypeScript</li><li>PostgreSQL / pgvector</li><li>Celery / Redis</li><li>SSE</li><li>Docker / Kubernetes</li><li>GitHub Actions</li></ul>
+    </div>
+
+    <div class="project" id="p-data">
+      <h4>潜研数据终端</h4>
+      <p class="meta">项目负责人之一 · 项目管理、产品与交互设计、前端开发及后端接口开发</p>
+      <div class="gallery">
+        <button type="button" class="g-main" aria-label="放大查看截图"><img src="assets/data-gis.png" alt="地图查询与分析" width="1920" height="953" loading="lazy"><span class="g-zoom">点击放大 ⤢</span></button>
+        <p class="g-cap"><b>地图查询与分析</b><span>在地图上划定查询范围，查看区域内的企业分布、统计图表和明细列表</span></p>
+        <div class="g-thumbs">
+          <button type="button" class="on" data-src="assets/data-gis.png" data-title="地图查询与分析" data-cap="在地图上划定查询范围，查看区域内的企业分布、统计图表和明细列表"><img src="assets/data-gis.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/data-query.png" data-title="数据查询" data-cap="组合多个筛选条件，通过表格查看查询结果"><img src="assets/data-query.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/data-config.png" data-title="字段配置" data-cap="设置字段是否显示、筛选方式和排列顺序，让同类数据表共用查询页面"><img src="assets/data-config.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/data-vc.png" data-title="数据可视化" data-cap="结合地图、区域排名、行业分布和明细列表展示分析结果（历史版本）"><img src="assets/data-vc.png" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <p>面向产业研究人员的数据平台，提供企业数据检索、产业地图、技术全景分析报告和文献问答。</p>
+      <ul class="points">
+        <li><b>配置化查询页</b>字段的查询方式、显示顺序和排序规则在后台配置，前台按配置生成筛选条件、结果表格和查询参数。新增结构类似的数据表时不用再写新页面；用户可以自选字段、调整列顺序、导出 Excel。</li>
+        <li><b>文献问答</b>接入 DocsGPT 开发文献问答前端，上传 PDF / TXT 后可以连续提问；文档和会话绑定，重新打开会话能看到之前的文件和问答记录。</li>
+        <li><b>产业地图与分析报告</b>用 Leaflet 实现圆形、多边形圈选，圈选范围可与行业、企业标签组合筛选，区域统计、行业分布图和企业列表使用同一套条件。另开发了技术全景分析报告页，论文趋势、专利热点、机构排名可导出 PDF。</li>
+        <li><b>后端接口</b>基于 Django + GraphQL 开发数据查询接口，负责 Schema 设计与 ORM 查询实现；支持地区、行业、机构等多条件组合筛选，并在数据库层完成关联数据的聚合统计。</li>
+        <li><b>工程与权限</b>用 pnpm workspace 管理多个应用，公共组件跨应用复用；实现管理后台基于角色的菜单和数据权限。</li>
+      </ul>
+      <ul class="pills"><li>Vue 3 / TypeScript</li><li>ECharts</li><li>Leaflet</li><li>pnpm workspace</li><li>Python / Django</li><li>GraphQL</li><li>PostgreSQL</li></ul>
+    </div>
+  </article>
+
+  <!-- 数字天地 -->
+  <article class="job">
+    <header class="job-h">
+      <p class="job-time">2019.04 — 2021.08</p>
+      <h3><a href="http://shuzitiandi.com/" target="_blank" rel="noopener noreferrer">数字天地（北京）信息科技有限公司 ↗</a><span class="attr">高新技术企业</span></h3>
+      <p class="job-role">高级前端工程师 · 政务信息化与 GIS 可视化</p>
+      <p>担任全国土壤信用记录系统、生物多样性保护监管平台前端组长，负责 GIS 地图模块、任务分配和带新人；把常用的查询、级联选择组件封装成公共组件供组内复用。</p>
+    </header>
+
+    <div class="project" id="p-soil">
+      <h4>全国土壤信用记录系统 <a class="ext" href="http://soilcredit.mee.gov.cn/#/XYJL" target="_blank" rel="noopener noreferrer">访问系统 ↗</a></h4>
+      <p class="meta">项目负责人之一 / 前端组长 · 核心前端及 BFF 接口开发</p>
+      <div class="gallery">
+        <button type="button" class="g-main" aria-label="放大查看截图"><img src="assets/soil-home.png" alt="公众查询首页" width="1788" height="927" loading="lazy"><span class="g-zoom">点击放大 ⤢</span></button>
+        <p class="g-cap"><b>公众查询首页</b><span>按从业单位、从业个人和项目名称查询信用信息</span></p>
+        <div class="g-thumbs">
+          <button type="button" class="on" data-src="assets/soil-home.png" data-title="公众查询首页" data-cap="按从业单位、从业个人和项目名称查询信用信息"><img src="assets/soil-home.png" alt="" loading="lazy"></button>
+          <button type="button" data-src="assets/soil-query.png" data-title="高级查询" data-cap="组合单位属性、项目类型等条件查询"><img src="assets/soil-query.png" alt="" loading="lazy"></button>
+        </div>
+      </div>
+      <p>面向从业单位和个人的信用记录系统，支持信用信息在线填报、审核和公众查询。本人从需求到上线全程负责前端交付。</p>
+      <ul class="points">
+        <li><b>查询、图表与地图</b>开发多条件查询、级联筛选和统计图表公共组件；Leaflet 实现地图定位与图层切换，Cesium 实现三维展示。</li>
+        <li><b>BFF 查询接口</b>用 Node.js 搭建 BFF 层，聚合后端数据接口，完成参数处理和数据转换，并负责前后端联调。</li>
+      </ul>
+      <ul class="pills"><li>Vue / JavaScript</li><li>ECharts</li><li>Leaflet / Cesium</li><li>Node.js（BFF）</li></ul>
+    </div>
+  </article>
+
+  <!-- 东方宇阳 -->
+  <article class="job">
+    <header class="job-h">
+      <p class="job-time">2016.07 — 2019.03</p>
+      <h3><a href="http://www.dossp.cn/" target="_blank" rel="noopener noreferrer">东方宇阳信息科技（北京）有限公司 ↗</a><span class="attr">高新技术企业、专精特新中小企业</span></h3>
+      <p class="job-role">前端开发工程师 · 企业风险管理</p>
+      <p>负责企业风险管理产品的前端和数据可视化开发。</p>
+    </header>
+
+    <div class="project" id="p-crp">
+      <h4>中粮集团 CRP 风险管理系统 <a class="ext" href="http://www.dossp.cn/home/course.html" target="_blank" rel="noopener noreferrer">项目背景 ↗</a></h4>
+      <p class="meta">核心前端开发</p>
+      <p>中粮集团内部的风险管理系统，包括大宗商品行情分析、风险展示和审批，2018.04 通过验收。</p>
+      <ul class="points">
+        <li><b>行情与审批页面</b>开发国际大豆期货等品种的价格走势、风险录入、规则配置和多级审批页面，并负责联调。</li>
+        <li><b>公共组件</b>封装通用查询和图表组件，实现图表联动和按权限显示的交互。</li>
+      </ul>
+      <ul class="pills"><li>Vue / JavaScript</li><li>ECharts</li></ul>
+    </div>
+  </article>
+</section>
+
+<!-- ================= 专业技能 ================= -->
+<section id="skills" aria-labelledby="h-skills">
+  <h2 class="sec-h" id="h-skills">专业技能</h2>
+  <dl class="skills">
+    <div><dt>大模型与 Agent</dt><dd>AI Agent、LangGraph 工作流编排、Function Calling / Tool Calling、MCP、Prompt 工程、结构化输出（Pydantic）、多模态（图文理解）、Human-in-the-loop、模型网关（LiteLLM，多厂商接入与降级）</dd></div>
+    <div><dt>RAG 与知识库</dt><dd>RAG、向量数据库（pgvector）、Embedding、文档解析与切分（Chunking）、混合检索、Rerank、引用溯源；模型效果评测、LLM 可观测性（Langfuse）</dd></div>
+    <div><dt>后端与数据库</dt><dd>Python、FastAPI、Django、Node.js（BFF）、RESTful API、GraphQL、PostgreSQL、Redis、Celery 异步任务、SSE 流式输出、多租户、RBAC 权限</dd></div>
+    <div><dt>前端与工程化</dt><dd>TypeScript、JavaScript、React、Vue 3、微信生态开发（小程序 / 公众号）、ECharts 数据可视化、Leaflet / Cesium（GIS）、Monorepo；Git、Docker、Kubernetes（K8s）、CI/CD（GitHub Actions）、AI 辅助编程（Claude Code / Codex）</dd></div>
+  </dl>
+</section>
+
+</main>
+</div>
+
+<dialog id="viewer" aria-label="截图预览">
+  <div class="v-bar">
+    <p id="v-title"></p>
+    <span id="v-idx" class="v-idx"></span>
+    <button type="button" id="v-close" aria-label="关闭">✕</button>
+  </div>
+  <div class="v-stage">
+    <button type="button" class="v-nav" id="v-prev" aria-label="上一张">‹</button>
+    <img id="v-img" alt="">
+    <button type="button" class="v-nav" id="v-next" aria-label="下一张">›</button>
+  </div>
+  <p id="v-cap" class="v-cap"></p>
+</dialog>
+</body>
+</html>
